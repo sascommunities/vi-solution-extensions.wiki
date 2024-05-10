@@ -1,6 +1,4 @@
-# Guides
-
-## Getting Started
+# Getting Started
 
 To get started quickly, we have an executable that creates a new Angular project that is ready for you to use to start developing solution extensions.
 

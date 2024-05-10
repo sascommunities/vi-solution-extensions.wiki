@@ -34,7 +34,7 @@ See our packages below:
 
 ## Getting Started
 
-See the [Getting Started](https://github.com/sassoftware/vi-solution-extensions/wiki/Getting-Started) section of our guide.
+See the [Getting Started](Getting-Started) section of our guide.
 
 ## Contributing
 

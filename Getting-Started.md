@@ -21,9 +21,9 @@ You are asked to enter the following information:
 **Note:** Some of this information is stored in the `.env` file, and can be changed later as required.
 This creates your new project and installs all the appropriate dependencies.
 
-## Creating a Solution Extension
+# Creating a Solution Extension
 
-### Desktop Solution Extensions
+## Desktop Solution Extensions
 
 We have schematics for multiple types of solution extension:
 
@@ -55,7 +55,7 @@ The script creates the following files:
 -   `[name].component.module.ts` - The Angular module for your solution extension. This is pre-built to define a new custom element for the solution extension and uses SAS Visual Investigator's API to register it with SAS Visual Investigator.
 -   `[name].control.ts` - Configuration for the control. This is mostly pre-configured, but you might want to add additional attributes - for example, to customize which properties appear in SAS Visual Investigator's properties panel when designing a page.
 
-### Mobile Solution Extensions
+## Mobile Solution Extensions
 
 We have schematics for multiple types of mobile solution extension:
 
@@ -72,17 +72,17 @@ You are prompted to give your solution extension a name and select the type.
 
 This script does the same as the [desktop command](#desktop-solution-extensions) other than it imports the newly created module into `components > src > mobile-app.module.ts`.
 
-## Deploying Solution Extensions
+# Deploying Solution Extensions
 
 Once you have used the `@sassoftware/vi-solution-extension-create` script to set up your project, the following npm script makes deploying your solution extensions simple. Run this command in the root of the project:
 
-### Desktop Solution Extensions
+## Desktop Solution Extensions
 
 ```shell
 npm run watch
 ```
 
-### Mobile Solution Extensions
+## Mobile Solution Extensions
 
 ```shell
 npm run watch:mobile

@@ -1,5 +1,3 @@
-# Getting Started
-
 To get started quickly, we have an executable that creates a new Angular project that is ready for you to use to start developing solution extensions.
 
 Execute the following script in the command line wherever you want this new project to be created:
